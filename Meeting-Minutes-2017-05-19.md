@@ -45,13 +45,15 @@
 * Smart endpoints and dumb pipes
 * Open source with permissible license (e.g. Apache 2.0)
 
-Layers
-Potential Open Source Components
-Communication / Messaging
-Apache Kafka, RabbitMQ
-Registration / Discovery
-Consul, Hyperbahn, ZooKeeper
-Load Balancing
-AWS Elastic Load Balancer, Netflix Eureka, HAProxy, Nginx
-Security
-Heart Working Group, Argonauts, OAuth2, OpenID Connect, User Managed Access (UMA, Kantara), SAML
+## Layers
+
+##Potential Open Source Components
+
+* Communication / Messaging
+    * Apache Kafka, RabbitMQ
+* Registration / Discovery
+    * Consul, Hyperbahn, ZooKeeper
+* Load Balancing
+    * AWS Elastic Load Balancer, Netflix Eureka, HAProxy, Nginx
+* Security
+    * Heart Working Group, Argonauts, OAuth2, OpenID Connect, User Managed Access (UMA, Kantara), SAML
