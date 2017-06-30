@@ -3,10 +3,10 @@
 ### Agenda
 
 * Reference Architecture
-* Goals
-* Principles
-* Practices
-* Layers
+    * Goals
+    * Principles
+    * Practices
+    * Layers
 * Potential Open Source Components
 
 ### Reference Architecture - Goals
