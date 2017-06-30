@@ -45,9 +45,9 @@
 * Smart endpoints and dumb pipes
 * Open source with permissible license (e.g. Apache 2.0)
 
-## Layers
+### Layers
 
-##Potential Open Source Components
+### Potential Open Source Components
 
 * Communication / Messaging
     * Apache Kafka, RabbitMQ
