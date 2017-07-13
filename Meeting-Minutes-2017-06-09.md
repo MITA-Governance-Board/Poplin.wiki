@@ -11,7 +11,7 @@
 
 ### MITA Governance Board
 
-Dr. Pam Miracusa, MITRE, presented information about the MITA Governance Board.
+Dr. Pam Misuraca, MITRE, presented information about the MITA Governance Board.
 
 ### MESC Conference
 
