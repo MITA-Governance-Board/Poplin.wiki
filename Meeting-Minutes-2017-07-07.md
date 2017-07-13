@@ -14,8 +14,8 @@ MITRE, VT, CNSI provided status
 ### Discussion of Schedule
 
 * Jeff Cook, MITRE, shared MITRE's draft schedule for shared services portion of RA
-* Action Item: Participants agreed to provide similar task list / schedule for their activities by next Friday
-* Action Item: Jeff will incorporate into master schedule / backlog
+* **Action Item: Participants agreed to provide similar task list / schedule for their activities by next Friday**
+* **Action Item: Jeff will incorporate into master schedule / backlog**
 
 ### Commitment and Executive Support for WG Participation
 
@@ -24,6 +24,6 @@ MITRE, VT, CNSI provided status
 
 ### Service Definition Template Format
 
-* Action Item: Andrew Laing to provide draft for discussion mid-next week (business process, object definitions)
-* Action Item: Subgroup (Anshuman, Dave, Drew, Jeff) will review / refine mid-next week
+* **Action Item: Andrew Laing to provide draft for discussion mid-next week (business process, object definitions)**
+* **Action Item: Subgroup (Anshuman, Dave, Drew, Jeff) will review / refine mid-next week**
 * Full working group will discuss in next Friday's call
