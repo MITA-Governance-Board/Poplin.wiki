@@ -11,7 +11,11 @@
 
 ### MITA Governance Board
 
+Dr. Pam Miracusa, MITRE, presented information about the MITA Governance Board.
+
 ### MESC Conference
+
+Dr. Sejal Patel, MITRE, talked about MESC pre-conference session plans for the Reference Architecture.
 
 ### RedHat OpenShift
 
