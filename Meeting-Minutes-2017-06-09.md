@@ -17,6 +17,10 @@ Dr. Pam Misuraca, MITRE, presented information about the MITA Governance Board.
 
 Dr. Sejal Patel, MITRE, talked about MESC pre-conference session plans for the Reference Architecture.
 
+### Language of Architecture
+
+Andrew Laing, VT, gave a presentation on the importance of a common vocabulary for architectural discussions and specifications.
+ 
 ### RedHat OpenShift
 
 Dave Hill, MITRE, presented a report on RedHat OpenShift, evaluating functionality, performance, scalability, interoperability, security, reliability, strength of community, technology and standards, licensing, market share, customers, pros, and cons.
