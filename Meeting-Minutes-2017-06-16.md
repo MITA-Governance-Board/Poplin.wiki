@@ -1,0 +1,1 @@
+## Reference Architecture Working Group Meeting Minutes 6/16/2017
