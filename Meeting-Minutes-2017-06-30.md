@@ -60,7 +60,7 @@
 ### GitHub
 
 * [https://github.com/MITA-Governance-Board/Reference-Architecture](https://github.com/MITA-Governance-Board/Reference-Architecture)
-* Please send dwhill[at]mitre[dot]org all GitHub user names that will need repository access
+* Please send Dave Hill all GitHub user names that will need repository access
 
 ### Project Tracking Tools
 
