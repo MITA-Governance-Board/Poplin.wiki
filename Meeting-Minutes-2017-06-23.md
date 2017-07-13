@@ -11,10 +11,10 @@
 
 ### Confirm resource commitments
 
-California: 0.5 FTE (2 people at 0.25 each)
-Vermont: 1 FTE (3 people at 0.33 each)
-CNSI: 2 FTE
-MITRE: 1.5 FTE (3 people)
+* California: 0.5 FTE (2 people at 0.25 each)
+* Vermont: 1 FTE (3 people at 0.33 each)
+* CNSI: 2 FTE
+* MITRE: 1.5 FTE (3 people)
 
 ### Revisit MES Functional Areas
 
