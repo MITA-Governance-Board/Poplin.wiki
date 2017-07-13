@@ -26,6 +26,8 @@ Members agreed on principles discussed last week - no changes.
 
 ### Layers
 
+[[https://github.com/MITA-Governance-Board/Reference-Architecture/blob/master/images/layers-20170526.png]]
+
 ### Open Source Components (Owners to Review Technology)
 
 * Platform as a Service (MITRE)
