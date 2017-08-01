@@ -1,1 +1,1 @@
-## Welcome to the Medicaid Reference Architecture wiki!
+## Welcome to the Project Poplin wiki!
