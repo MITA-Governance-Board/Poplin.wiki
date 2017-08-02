@@ -76,6 +76,8 @@
 
 * MITRE presented an overview of project tracking tools and indicated top three candidates
 
+[[https://github.com/MITA-Governance-Board/Poplin/blob/master/images/project-tracking-tool.png]]
+
 ### Next week
 
 * Complete schedules
