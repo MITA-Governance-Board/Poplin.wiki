@@ -21,7 +21,8 @@
 ### Status Roundtable
 
 * CNSI
-    * Last week - 
+    * Last week 
+[[https://github.com/MITA-Governance-Board/Poplin/blob/master/images/CNSI-sprint-1-tasks.png]]
     * This week - Continue to work on tasks
     * Blockers? - None
 * MITRE
