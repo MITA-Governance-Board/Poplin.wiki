@@ -52,7 +52,7 @@
 
 ### Layers
 
-[[https://github.com/MITA-Governance-Board/Reference-Architecture/blob/master/images/layers-20170519.png]]
+[[https://github.com/MITA-Governance-Board/Poplin/blob/master/images/layers-20170519.png]]
 
 ### Potential Open Source Components
 
