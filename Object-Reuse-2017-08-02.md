@@ -2,9 +2,9 @@
 
 ### Agenda
 
-Purpose (2 minutes)
-Discussion (55 minutes)
-Wrap-up (3 minutes)
+* Purpose (2 minutes)
+* Discussion (55 minutes)
+* Wrap-up (3 minutes)
 
 ### Notes
 
