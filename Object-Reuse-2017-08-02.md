@@ -11,7 +11,7 @@
 * Should create an object repository
     * Similar to [http://standardhealthrecord.org/shr/](http://standardhealthrecord.org/shr/)
     * Objects can be broken into categories for easy lookup
-    * Services definitions can then simply reference object specifiction in object repository
+    * Service definitions can then simply reference object specification in object repository
     * If an extension is needed, the service definition itself should document additional fields, types, values, as specified in the service definition template 
 * Objects should have points of extension
     * Single element with data blob
