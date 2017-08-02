@@ -50,6 +50,8 @@ MITRE presented a demonstration of Pivotal Tracker
 * MESRA – Medicaid Enterprise System Reference Architecture
 * AMIE - Advanced Medicaid Integration Environment
 
+**Poplin** was selected as the project name.
+
 ### Next week
 
 * Start of next sprint
