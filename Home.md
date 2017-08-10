@@ -1,6 +1,6 @@
 ## Welcome to the Project Poplin wiki!
 
-[[https://github.com/MITA-Governance-Board/Poplin/blob/master/images/poplin.svg]]
+[[https://github.com/MITA-Governance-Board/Poplin/blob/master/images/poplin@2x.png]]
 
 ### What is the Poplin project?
 
