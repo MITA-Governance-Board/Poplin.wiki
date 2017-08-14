@@ -9,7 +9,6 @@
 
 * CNSI
     * Last week - Started on enrollment business flows (20%), putting documentation into the format
-[[https://github.com/MITA-Governance-Board/Poplin/blob/master/images/CNSI-sprint-1-tasks-20170728.png]]
     * This week - Continue on Sprint 2 tasks
     * Blockers? - None
 * MITRE
