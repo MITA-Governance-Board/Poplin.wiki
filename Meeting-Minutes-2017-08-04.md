@@ -1,4 +1,5 @@
 ### Agenda
+
 * Status roundtable
 * Service definition template consolidation
 * Project logo
