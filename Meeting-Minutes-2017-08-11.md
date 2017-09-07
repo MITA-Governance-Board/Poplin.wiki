@@ -29,7 +29,8 @@ MITRE walked through the unified service definition document, including the sect
 
 ### Project Logo
 
-* Logo #3 is the winner
+[[https://github.com/MITA-Governance-Board/Poplin/blob/master/images/poplin@1x.png]]
+* Logo #3 is the winner 
 
 ### Project Web Site
 
